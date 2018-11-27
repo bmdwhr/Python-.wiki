@@ -1,5 +1,5 @@
 Python语法基础
-Python语法基础，python语法比较简单，采用缩紧方式。
+
 # print absolute value of a integer
 a = 100if a >= 0:
     print(a)else:
